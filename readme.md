@@ -3,7 +3,7 @@
 An open-source geospatial analytics tool that maps and animates urban transit accessibility. This project leverages static GTFS feeds, OpenStreetMap (OSM) networks, and temporal routing analysis to generate dynamic, animated transit isochrones showing how far a commuter can travel over time.
 
 <p align="center">
-  <img src="outputs/isochrone output.gif" alt="Transit Isochrone Animation Demo" width="600">
+  <img src="Outputs/isochrone output.gif" alt="Transit Isochrone Animation Demo" width="600">
 </p>
 
 ## 🚀 Project Overview
