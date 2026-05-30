@@ -1,0 +1,17 @@
+# Python bytecode and cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Exclude large raw and processed spatial datasets
+data/raw/*
+data/processed/*
+
+# Exclude temporary frame generation folders
+outputs/frames/
+
+# Keep the data directory structure intact on git, even if empty
+!data/raw/.gitkeep
+!data/processed/.gitkeep

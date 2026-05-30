@@ -1,0 +1,9 @@
+osmnx>=2.1.0
+geopandas>=1.0.1
+networkx>=3.6.1
+pandas>=2.2.2
+numpy>=2.0.2
+contextily
+imageio
+imageio-ffmpeg
+matplotlib
